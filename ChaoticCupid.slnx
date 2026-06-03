@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ChaoticCupid/ChaoticCupid.csproj" />
+  <Project Path="Cupid/Cupid.csproj" />
+  <Project Path="SinglePerson/SinglePerson.csproj" />
+</Solution>

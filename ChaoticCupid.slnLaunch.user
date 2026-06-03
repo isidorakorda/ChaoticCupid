@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ChaoticCupid\\ChaoticCupid.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Cupid\\Cupid.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SinglePerson\\SinglePerson.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
